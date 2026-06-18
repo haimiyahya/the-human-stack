@@ -1,0 +1,10 @@
+[dedication]
+= Dedication
+
+To the systems engineers who first realized that the human body isn't a machine that breaks—it's a legacy system running incompatible inputs on undocumented code.
+
+To the biochemists who traced the threads all the way down to the molecular level, then had the patience to explain them to the rest of us.
+
+And to anyone who has ever been told "your numbers are fine" while your system is clearly running at 20% efficiency.
+
+This is your debugging manual.

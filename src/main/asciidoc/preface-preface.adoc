@@ -1,0 +1,43 @@
+[preface]
+= Preface: Your System Has No Documentation
+
+== The Legacy System Problem
+
+You are running on legacy hardware. Specifically, you're executing code that was last updated during the Pleistocene epoch—roughly 2.6 million to 11,700 years ago—on a firmware package that hasn't seen a proper patch since the Agricultural Revolution. Your kernel version is effectively `H. sapiens v. Late-Pleistocene`, and someone is trying to run 21st-century inputs on it without so much as a compatibility layer.
+
+This book treats human physiology not as a collection of isolated symptoms to be managed, but as what it actually is: a highly distributed, fault-tolerant, reactive system with undocumented dependencies and runtime constraints that most modern humans have never heard of. When your system fails, it's not because the hardware is defective. It's because you're feeding it inputs that the original engineers never anticipated.
+
+== Why This Book Uses Systems Engineering Vocabulary
+
+There are thousands of health books that will tell you to "eat right," "exercise more," and "manage stress." This is not one of them. Those books are written in the language of lifestyle advice. This book is written in the language of system architecture, because that is what human physiology actually is.
+
+When we say that blood pressure is a feedback loop maintaining homeostasis, that is not a metaphor. When we describe insulin resistance as a receptor saturation problem, we are describing an actual biochemical mechanism. When we talk about the gut microbiome as an external runtime library, we are describing a literal biological reality.
+
+The vocabulary of systems engineering—feedback loops, load balancing, throughput bottlenecks, material fatigue, cascading failures—is not a cute framing device for talking about health. It is the most accurate language we have for describing what is actually happening inside your body right now.
+
+== The Compiler Warning
+
+Your doctor is trained in acute intervention. When something breaks, medicine knows how to patch it. But medicine is spectacularly bad at explaining why it broke in the first place, and even worse at explaining how the system works as an integrated whole.
+
+This is not a criticism of medical professionals. It is an acknowledgment of specialization. Your cardiologist understands the plumbing. Your endocrinologist understands the fuel injectors. Your gastroenterologist understands the waste processing system. But none of them are looking at the system architecture document, because there isn't one.
+
+This book is that missing documentation.
+
+== How to Read This Book
+
+This book is divided into four functional modules, each addressing a specific subsystem of human architecture:
+
+* *Module 1: The Protocol Mismatch*—How your ancestral firmware conflicts with modern inputs
+* *Module 2: The Plumbing Subsystem*—Why your blood pressure rises and how your kidneys manage fluid dynamics
+* *Module 3: Fuel Tank Management*—How your body selects and processes energy substrates
+* *Module 4: The Core Runtime Library*—The microbial ecosystem that powers your gut lining
+
+Each module builds on the previous ones. The pressure-natriuresis curve in Module 2 connects directly to the sodium reward loop in Module 1. The glycation chemistry that stiffens your vessels in Module 2 is driven by the glucose metabolism detailed in Module 3. The microbial energy production in Module 4 explains why the fiber recommendations in earlier modules matter.
+
+You can read this cover to cover, or you can jump to the subsystem that's currently throwing errors. Either way, you will come away with a better understanding of your system architecture than 99% of medical professionals, because you'll understand the integration points.
+
+== The Compiler Warning, Revisited
+
+This book contains technical biochemical detail. It discusses GLUT-1 transporters, collagen cross-linking kinetics, and short-chain fatty acid synthesis pathways. It does this because the only way to actually debug a system is to understand what's happening at the code level. Simplified metaphors are fine for cocktail parties, but they won't help you when your system is crashing.
+
+If you want generic health advice, there are thousands of other books. If you want to understand your system architecture, read on.

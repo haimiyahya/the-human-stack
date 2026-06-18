@@ -1,0 +1,39 @@
+= The Human Stack: System Architecture, Legacy Code and the Optimization of Human Hardware
+:doctype: book
+:toc: left
+:toclevels: 3
+:sectnums:
+:partnums:
+:icons: font
+:source-highlighter: pygments
+:front-matter-numbers:
+
+include::dedication-dedication.adoc[]
+include::preface-preface.adoc[]
+
+:partnum: 0
+[part]
+= System Architecture and Legacy Code
+
+== The Ancestral Stack
+include::chapters/module-01-protocol-mismatch.adoc[leveloffset=+1]
+
+== The Plumbing Subsystem
+include::chapters/module-02-plumbing-subsystem.adoc[leveloffset=+1]
+
+:partnum: 1
+[part]
+= Runtime Optimization
+
+== Fuel Tank Management
+include::chapters/module-03-fuel-management.adoc[leveloffset=+1]
+
+== The Core Runtime Library
+include::chapters/module-04-runtime-library.adoc[leveloffset=+1]
+
+include::conclusion.adoc[]
+
+:appendix:
+ Appendix A: Biochemical Reference
+ Appendix B: Systems Engineering Glossary
+ Appendix C: Laboratory Metrics Dashboard

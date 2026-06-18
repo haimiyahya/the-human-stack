@@ -1,0 +1,169 @@
+= The Human Stack - Complete Book Outline
+
+Document Version: 1.0.0
+Target Word Count: ~60,000 words
+Author: [To Be Specified]
+
+== Preface: Your System Has No Documentation
+
+* The Legacy System Problem
+* Why This Book Uses Systems Engineering Vocabulary
+* The Compiler Warning: What Your Doctor Isn't Telling You
+* How to Read This Book
+
+== Part 1: System Architecture and Legacy Code
+
+=== Module 1: The Protocol Mismatch (The Ancestral Stack)
+
+Word Target: 12,000 words
+
+==== Chapter 1.1: The Firmware Version
+* Evolutionary timeline as release history
+* The Pleistocene epoch as the "Production Environment"
+* Genetic drift as "Technical Debt"
+* Why you can't patch the kernel (you can change epigenetics, not DNA)
+
+==== Chapter 1.2: The Dopamine-Driven Catch-22
+* Neurological action potentials require sodium
+* The sodium-glucose reward loop as legacy code
+* Scarcity as the default system state
+* The "bliss point" as a buffer overflow exploit
+
+==== Chapter 1.3: The Environmental Drift
+* Ancestral nutrient density vs. modern caloric abundance
+* The false pattern matching problem
+* Hyper-palatable formulations as malicious input
+* Circadian disruption as clock drift
+
+==== Chapter 1.4: Protocol Mismatch Syndrome
+* Defining the mismatch quantitatively
+* The inflammation cascade as unhandled exception
+* Autoimmune responses as friendly fire
+* Metabolic syndrome as system overload
+
+=== Module 2: The Plumbing Subsystem (Hypertension & Kidney Mechanics)
+
+Word Target: 15,000 words
+
+==== Chapter 2.1: Warship Engineering Room Architecture
+* The cardiovascular system as pressurized conduit network
+* The heart as redundant pump array
+* Vascular compliance as material science
+* The kidney as filtration controller
+
+==== Chapter 2.2: Pressure-Natriuresis Optimization
+* The renal function curve explained
+* Genetic variants in sodium handling
+* Why hypertension is a feature, not a bug
+* The RAAS feedback loop as PID controller
+
+==== Chapter 2.3: The Glycation Problem
+* Glucose chemistry: reducing sugar behavior
+* The Maillard reaction in vivo
+* Collagen and elastin cross-linking
+* AGEs as material fatigue
+
+==== Chapter 2.4: Vascular Material Stress
+* Pulse wave velocity as compliance metric
+* Systolic vs. diastolic pressure as load parameters
+* The aorta as expansion tank
+* Why diuretics are temporary patches
+
+==== Chapter 2.5: Root-Cause Debugging
+* The ACE inhibitor mechanism
+* Why calcium channel blockers are load reducers
+* Sodium restriction as input optimization
+* The holistic debugging approach
+
+== Part 2: Runtime Optimization
+
+=== Module 3: Fuel Tank Management (The Metabolic Engine)
+
+Word Target: 15,000 words
+
+==== Chapter 3.1: The Dual-Tank Architecture
+* Glucose as primary fuel (Gas Tank A)
+* Ketones as secondary fuel (Gas Tank B)
+* Mitochondrial substrate preference
+* The Randle Cycle as fuel selector
+
+==== Chapter 3.2: Insulin as Storage Controller
+* The insulin receptor as key-lock mechanism
+* Lipogenesis vs. lipolysis
+* The insulin resistance threshold
+* Why fasting flips the switch
+
+==== Chapter 3.3: The Catastrophic Failure Mode
+* Low-carb + low-fat = engine starvation
+* Gluconeogenesis as catabolic emergency protocol
+* Muscle tissue as emergency fuel reserve
+* Metabolic damage from dual restriction
+
+==== Chapter 3.4: Molecular Gate Competition
+* GLUT-1 transporters as loading docks
+* Glucose vs. Vitamin C structural similarity
+* Competitive inhibition kinetics
+* The scurvy-diabetes connection
+
+==== Chapter 3.5: The Oxalate Cascade
+* Vitamin C degradation pathways
+* Oxalate formation chemistry
+* Calcium oxalate crystallization
+* Kidney stone formation as precipitation event
+
+=== Module 4: The Core Runtime Library (The Microbial Ecosystem)
+
+Word Target: 15,000 words
+
+==== Chapter 4.1: The Distributed Architecture
+* Human cells as minority shareholders (43% human, 57% microbial)
+* The gut as data center
+* Microbial genome as external library
+* API interfaces between host and symbionts
+
+==== Chapter 4.2: Microbiota-Accessible Carbohydrates (MACs)
+* Fiber types and fermentation profiles
+* Soluble vs. insoluble as runtime vs. structural
+* The upper gut bypass mechanism
+* Resistant starch as delayed input
+
+==== Chapter 4.3: The SCFA Power Grid
+* Butyrate synthesis pathway
+* Colonocyte energy dependence (70% from butyrate)
+* Acetate and propionate as systemic metabolites
+* The epigenetic regulation by SCFAs
+
+==== Chapter 4.4: Infrastructure Collapse
+* "Leaky gut" as firewall breach
+* Tight junction protein dynamics
+* LPS translocation as security exploit
+* Systemic inflammation from gut origin
+
+==== Chapter 4.5: Runtime Library Maintenance
+* Prebiotic input as library dependency management
+* Fermented foods as external module deployment
+* Antibiotic effects as library deletion
+* Diversity as redundancy requirement
+
+== Conclusion: The Systems Engineering Approach to Human Health
+
+* The root-cause debugging mindset
+* Input optimization vs. symptom suppression
+* The maintenance schedule
+* Your body is the only hardware you get
+
+== Appendices
+
+=== Appendix A: Biochemical Reference
+* Key molecules and structures
+* Metabolic pathway diagrams
+* Hormonal cascade mappings
+
+=== Appendix B: Systems Engineering Glossary
+* Technical definitions applied to biology
+* Translation guide for medical terminology
+
+=== Appendix C: Laboratory Metrics Dashboard
+* Blood panels as system monitoring
+* Reference ranges vs. optimal ranges
+* Trend analysis protocols

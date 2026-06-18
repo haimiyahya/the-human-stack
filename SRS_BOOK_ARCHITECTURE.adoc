@@ -1,0 +1,85 @@
+= Specification for Agile Artifact Development (SAAD): "The Human Stack"
+
+Document Version: 1.0.0
+Target Output: Comprehensive Non-Fiction Technical Health Book (~60,000 words)
+
+== Tone/Style Module
+Highly analytical, system-engineering analogies, grounded in hard biochemistry, accessible but completely unapologetic about technical accuracy. Zero fluffy marketing jargon.
+
+== 1. System Overview & Core Philosophy
+
+The core thesis of this book is that the human body is a highly distributed, reactive legacy system with undocumented third-party dependencies. It treats health conditions not as isolated disease states, but as cascading system failures resulting from incompatible inputs (modern environment) running on ancient source code (hunter-gatherer genetics).
+
+=== The Core Architectural Principles (The 4 Pillars):
+
+1. *The Pressure-Natriuresis Curve Shift*: Hypertension is often a functional compensation loop where the kidneys require elevated pressure to filter poorly managed sodium loads.
+2. *Advanced Glycation End-products (AGEs)*: High blood glucose causes structural cross-linking (hardening) of vascular collagen, turning flexible conduits into rigid pipes.
+3. *The Dual-Fuel Tank Paradox*: The body runs on glucose or fatty acids/ketone bodies. Cutting both simultaneously (low-carb + low-fat) causes catastrophic energy starvation and muscle tissue catabolism via gluconeogenesis.
+4. *Microbiota-Accessible Carbohydrates (MACs)*: Trillions of symbiotic gut microbes act as an essential runtime library. They ferment indigestible fibers into Short-Chain Fatty Acids (SCFAs/Butyrate), which serve as the primary power source for the gut barrier lining.
+
+== 2. Structural Requirements (The Chapter Stack)
+
+The book is generated sequentially across four primary functional modules:
+
+----
+[Module 1: The Protocol Mismatch] ──► [Module 2: The Plumbing Subsystem]
+                                                |
+                                                v
+[Module 4: The Core Runtime Library] ◄── [Module 3: Fuel Tank Management]
+----
+
+=== Module 1: The Protocol Mismatch (The Ancestral Stack)
+
+*Objective*: Define the evolutionary "Mismatch Theory" as an outdated firmware problem.
+
+*Key Engineering Concept*: The "Dopamine-Driven Catch-22." In an environment of absolute scarcity, the brain evolved high-priority reward loops for two rare resources: Sodium (essential for neurological action potentials) and Glucose (instant cellular energy).
+
+*Agent Directives*: Frame modern processed foods as a malicious exploit targeting this legacy source code. Contrast ancestral nutrient density with modern hyper-palatable formulations ("the bliss point").
+
+=== Module 2: The Plumbing Subsystem (Hypertension & Kidney Mechanics)
+
+*Objective*: Demystify blood pressure as fluid dynamics and material science.
+
+*Key Engineering Concept 1*: Pressure-Natriuresis Optimization. Explain why stingy genetic variants require high-pressure inputs to force the kidneys to excrete sodium. High blood pressure is the body maintaining systemic uptime at the expense of hardware longevity.
+
+*Key Engineering Concept 2*: Vascular Material Stress. Detail the biochemistry of Glycation. Explain how glucose binds to collagen and elastin, creating AGEs that physically cross-link the fibers, causing loss of vessel compliance (pipe hardening).
+
+*Agent Directives*: Explicitly use the warship engine room analogy. Contrast modern reductionist triage (patching a localized pipe with an ACE inhibitor or diuretic without fixing the input load) with strategic root-cause debugging.
+
+=== Module 3: Fuel Tank Management (The Metabolic Engine)
+
+*Objective*: Break down the biochemistry of fat loss, insulin suppression, and energy substrate selection.
+
+*Key Engineering Concept 1*: The Dual-Tank Fuel System. The body utilizes glucose or ketones. Detail the catastrophic failure mode of the "Low-Carb, Low-Fat Diet"—starving the engine of both primary fuels, forcing the system to tear down its own infrastructure (muscle tissue catabolism) via gluconeogenesis to maintain basal metabolic functions.
+
+*Key Engineering Concept 2*: Molecular Gate Competition. Explain the structural similarity between Glucose and Vitamin C (ascorbic acid). Detail how high blood glucose levels outcompete Vitamin C for the GLUT-1 transport doors, trapping the vitamin in the bloodstream.
+
+*Key Engineering Concept 3*: The Oxalate Cascade. Explain how unabsorbed, degraded Vitamin C breaks down into oxalates, which pair with insulin-retained calcium to form Calcium Oxalate kidney stones.
+
+=== Module 4: The Core Runtime Library (The Microbial Ecosystem)
+
+*Objective*: Reframe human digestion as an API shared with a third-party microservice array.
+
+*Key Engineering Concept*: Short-Chain Fatty Acid (SCFA) Production. Detail how MACs (Microbiota-Accessible Carbohydrates) bypass upper-gut human enzymes completely untouched. They serve as raw input for the colon's bioreactor, where microbes ferment them into Butyrate, Acetate, and Propionate.
+
+*Key Engineering Concept 2*: Infrastructure Power Grid. Explain that the gut lining cells (colonocytes) derive 70% of their energy directly from Butyrate. Starving the microbes causes localized structural collapse ("leaky gut"), introducing systemic security vulnerabilities (inflammation).
+
+*Agent Directives*: End with the philosophical shift from "What do I want to eat?" to "What do we need to share today?"
+
+== 3. Style and Prompt Constraints for the Writing Agent
+
+*Rule 1: Ban Generalities*: Never allow the agent to write "Exercise is good" or "Eat a balanced diet." It must say "150 minutes of zone 2 cardio optimizes mitochondrial density" or "restricting glycemic inputs to less than 50 grams per day lowers basal insulin."
+
+*Rule 2: Systems Engineering Vocabulary*: Use terms like inputs/outputs, feedback loops, runtime, system state, hardware fatigue, throughput, bottleneck, latency, and protocol overload to describe biological functions.
+
+*Rule 3: Technical Integrity*: Maintain strict, correct biochemical labels (e.g., Glomerular Hemodynamics, Advanced Glycation End-products, GLUT-1 receptors, Calcium Oxalate, Butyrate). Do not dilute the science; explain it via mechanics.
+
+*Rule 4: Pacing Protocol*: Instruct the agent to write one chapter at a time. It must present a detailed outline of the chapter's sub-sections for approval before writing the actual prose.
+
+== 4. Suggested Project Title Parameters
+
+When instructing the agent to generate titles or cover concepts, restrict it to the following technical style variations:
+
+1. *The Human Stack*: Systems Architecture, Legacy Code, and the Optimization of Human Hardware.
+2. *Debugging Homeostasis*: Why Modern Medicine Patches the Microservice Instead of Fixing the System Architecture.
+3. *The Maintenance Manual*: Optimizing the Ancient Codebase of the Human Body.

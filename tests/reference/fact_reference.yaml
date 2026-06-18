@@ -1,0 +1,177 @@
+# Reference values for fact validation in The Human Stack
+# Sources: Peer-reviewed literature, clinical guidelines, and scientific consensus
+# Last Updated: 2025-01-18
+
+# ============================================================================
+# BLOOD PRESSURE
+# ============================================================================
+blood_pressure_systolic_max: 120
+blood_pressure_diastolic_max: 80
+blood_pressure_unit: mmHg
+blood_pressure_source: ACC/AHA 2017 Hypertension Guideline
+blood_pressure_year: 2017
+
+pulse_wave_velocity_young: 6
+pulse_wave_velocity_elderly: 10
+pulse_wave_velocity_stiff: 13
+pulse_wave_velocity_unit: m/s
+
+# ============================================================================
+# GLUCOSE
+# ============================================================================
+glucose_fasting_normal_max: 100
+glucose_fasting_unit: mg/dL
+glucose_postprandial_max: 140
+glucose_hba1c_normal_max: 5.6
+glucose_source: American Diabetes Association Standards of Care
+glucose_year: 2023
+
+glut1_km_glucose: 1.5
+glut1_km_unit: mM
+glut1_normal_blood_glucose: 5.0
+
+# ============================================================================
+# SODIUM
+# ============================================================================
+sodium_ancestral_avg: 700
+sodium_ancestral_unit: mg/day
+sodium_modern_avg: 3400
+sodium_recommended_upper: 2300
+sodium_ideal: 1500
+sodium_source: Intersalt Study; CDC; AHA
+
+# ============================================================================
+# CELL COUNTS
+# ============================================================================
+cell_human_trillion: 30
+cell_microbial_trillion: 39
+cell_human_percent: 43
+cell_microbial_percent: 57
+cell_source: Sender et al. PLoS Biology 2016
+
+brain_neurons_billion: 86
+brain_source: Herculano-Houzel 2009
+
+# ============================================================================
+# FIBER
+# ============================================================================
+fiber_who_recommendation: 25
+fiber_women_19_30: 28
+fiber_women_31_50: 25
+fiber_men_19_30: 34
+fiber_men_31_50: 31
+fiber_western_avg: 16
+fiber_hunter_gatherer_min: 50
+fiber_unit: g/day
+fiber_source: WHO 2023; Dietary Guidelines for Americans 2020-2025
+
+# ============================================================================
+# ATP AND METABOLISM
+# ============================================================================
+atp_per_glucose_min: 30
+atp_per_glucose_max: 32
+atp_unit: ATP/glucose
+atp_source: Biology LibreTexts; NCBI StatPearls; BioNumbers
+
+glycation_type: non-enzymatic Maillard reaction
+glycation_collagen_half_life_years: 15
+glycation_diabetes_acceleration_factor: 6
+
+# ============================================================================
+# KIDNEY AND CARDIOVASCULAR
+# ============================================================================
+kidney_nephrons_per_kidney: 1000000
+kidney_proximal_reabsorption_percent: 65
+kidney_atrial_contribution_percent: 20
+kidney_rv_systolic: 25
+kidney_rv_diastolic: 4
+kidney_lv_systolic: 120
+kidney_lv_diastolic: 80
+kidney_unit: mmHg or percent
+
+# ============================================================================
+# MICROBIOME AND SCFAs
+# ============================================================================
+microbiome_genes: 3300000
+microbiome_genes_ratio_to_human: 150
+
+butyrate_colonocyte_energy_percent: 70
+butyrate_colonocyte_range_min: 60
+butyrate_colonocyte_range_max: 80
+butyrate_alternative_fuel: glutamine
+butyrate_source: Donohoe et al. PLoS Biology 2011
+
+macs_definition: Microbiota-Accessible Carbohydrates
+macs_types: resistant_starch; inulin; fructans; pectin; beta_glucan
+macs_source: PMC 2023
+
+scfa_acetate_ratio: 60
+scfa_propionate_ratio: 20
+scfa_butyrate_ratio: 20
+scfa_unit: percent
+
+# ============================================================================
+# KETONES
+# ============================================================================
+ketone_types: acetoacetate; beta_hydroxybutyrate; acetone
+ketone_production_site: liver_mitochondria
+ketone_brain_fuel_percent: 70
+ketone_source: PMC 2020
+
+randle_cycle_mechanism: reciprocal inhibition between glucose and fatty acid oxidation
+
+# ============================================================================
+# VITAMIN C
+# ============================================================================
+vitamin_c_daily_women: 75
+vitamin_c_daily_men: 90
+vitamin_c_unit: mg/day
+vitamin_c_shared_transporter: GLUT1
+vitamin_c_form: dehydroascorbic acid DHA
+vitamin_c_hyperglycemia_effect: inhibits cellular uptake
+vitamin_c_source: PMC 2019
+
+# ============================================================================
+# OXALATE
+# ============================================================================
+oxalate_vitamin_c_conversion_per_60mg: 30
+oxalate_risk_threshold_mg: 2000
+oxalate_stone_type: calcium oxalate
+oxalate_kidney_stones_percent: 80
+oxalate_source: PMC 2016
+
+# ============================================================================
+# MACRONUTRIENTS
+# ============================================================================
+protein_percent_min: 20
+protein_percent_max: 45
+fat_percent_min: 7
+fat_percent_max: 60
+carb_percent_min: 15
+carb_percent_max: 50
+
+# ============================================================================
+# INSULIN SIGNALING
+# ============================================================================
+insulin_pathway: insulin_receptor; IRS; PI3K; Akt; GLUT4
+glut4_location: skeletal_muscle; adipose_tissue
+
+# ============================================================================
+# TIMELINE
+# ============================================================================
+pleistocene_start_years: 2600000
+pleistocene_end_years: 11700
+pleistocene_unit: years_BP
+
+# ============================================================================
+# GUT BARRIER
+# ============================================================================
+tight_junction_proteins: claudins; occludin; ZO-1; ZO-2; JAMs
+leaky_gut_triggers: dysbiosis; zonulin; SCFA_deficiency; gluten
+
+# ============================================================================
+# CIRCADIAN
+# ============================================================================
+circadian_clock_genes: CLOCK; BMAL1; PER; CRY
+circadian_master_clock: SCN_suprachiasmatic_nucleus
+circadian_zeitgebers: light; food; activity
